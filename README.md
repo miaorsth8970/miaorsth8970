@@ -24,9 +24,9 @@
 <p align="center">
 <a href="https://miaorsth8970.atabook.org">᧔ ata ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://guns.lol/miaorsth8970">᧔ guns ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a
-href="https://listography.com/0793121052">᧔ list ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://decomytree.net/t/RWu7Y9">᧔ 🎁🎄 ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://listography.com/0793121052">᧔ list ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://miaorsth8970.straw.page">᧔ straw ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://decomytree.net/t/RWu7Y9">᧔ 🎁🎄 ᧓</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 <p align="center">
 
